@@ -1,0 +1,20 @@
+Enter Unique Array Elements --
+
+Enter Elements [0] --12
+Enter Elements [1] --7
+Enter Elements [2] --15
+Enter Elements [3] --23
+Enter Elements [4] --8
+Enter Elements [5] --11
+Enter Elements [6] --19
+Enter Elements [7] --21
+Enter Elements [8] --29
+Enter Elements [9] --17
+
+Unique Array Elements are --
+
+12 7 15 23 8 11 19 21 29 17
+
+Prime Array Elements are --
+
+7 23 11 19 29 17

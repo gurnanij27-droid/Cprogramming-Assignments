@@ -1,0 +1,5 @@
+Enter a String --HELLO
+
+Series of String is --
+
+H HE HEL HELL HELLO E EL ELL ELLO L LL LLO L LO O

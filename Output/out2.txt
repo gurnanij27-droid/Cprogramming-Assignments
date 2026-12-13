@@ -1,0 +1,22 @@
+Enter a Number -- 5
+Number 5 is One Digit Number
+
+Do you want to continue this code. press 1 else any key
+
+
+Enter a Number -- 45
+Number 45 is Two Digit Number
+
+Do you want to continue this code. press 1 else any key
+
+
+Enter a Number -- 345
+Number 345 is Three Digit Number
+
+Do you want to continue this code. press 1 else any key
+
+
+Enter a Number -- 1234
+Wrong Input.. Please Input Again..
+
+Do you want to continue this code. press 1 else any key

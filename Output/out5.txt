@@ -1,0 +1,8 @@
+Enter a Number - 17
+
+Number 17 is Prime Number.
+
+
+Enter a Number - 20
+
+Number 20 is Not Prime Number.

@@ -1,0 +1,12 @@
+Palindrome Number Checker --
+
+Enter a Number -- 121
+
+Number 121 is a Palindrome Number
+
+
+Palindrome Number Checker --
+
+Enter a Number -- 456
+
+Number 456 is Not a Palindrome Number.

@@ -1,0 +1,28 @@
+Sorting Algorithem Application..
+
+1. Selection Sorting
+2. Bubble Sorting
+3. Insertion Sorting
+
+Selection Sorting..
+
+Enter Array Elements..
+10
+4
+8
+2
+6
+1
+9
+3
+7
+5
+
+Array Elements are --
+
+10 4 8 2 6 1 9 3 7 5
+
+After Selection Sorting Array Elements Are--
+1 2 3 4 5 6 7 8 9 10
+
+Do you want to continue. Press 1 else any key..

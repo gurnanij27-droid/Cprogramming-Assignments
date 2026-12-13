@@ -1,0 +1,15 @@
+Enter Student Details --
+Enter Student Name--Janvi Gurnani
+Enter Student Marks --
+C Programming (0-100) --85
+Computer Fundamentals (0-100) --78
+Operating System (0-100) --90
+
+Student Details Are--
+Student Name--Janvi Gurnani
+C Programming--85.00
+Computer Fundamentals--78.00
+Operating System--90.00
+Total Marks--253/300
+Percentage-- 84.33 %
+Division-- First Division
