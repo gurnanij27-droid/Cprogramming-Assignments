@@ -3,6 +3,7 @@
 Welcome to my **C Programming Assignment Project!**
 
 This project is created as part of my BCA First Semester coursework at **Dezyne École College**. It contains 20 C programming assignments with their source codes and corresponding outputs, presented through a simple and interactive website.
+https://gurnanij27-droid.github.io/Cprogramming-Assignments/#
 
 ## 🌐 About the Project
 
